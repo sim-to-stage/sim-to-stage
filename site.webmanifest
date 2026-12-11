@@ -1,0 +1,13 @@
+{
+  "name": "Sim-to-Stage",
+  "short_name": "S2S",
+  "start_url": "/",
+  "display": "browser",
+  "icons": [
+    {
+      "src": "/brand/sim2stage/approved-hd-20261205/icon-dark-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "publications": [
+    {
+      "id": "sim-to-stage",
+      "title": "Sim-to-Stage: A Paradigm for Live Performance Production",
+      "author": "Tiantian Chen",
+      "author_family": "Chen",
+      "bibliographic_author": "Chen, Tiantian",
+      "version": "v0.1",
+      "published": "2026-05-14",
+      "status": "published",
+      "publication_type": "Position paper / preprint",
+      "founder_approved": true,
+      "doi": "10.5281/zenodo.20175082",
+      "arxiv": null,
+      "zenodo": "https://zenodo.org/records/20175082",
+      "reader": "/paper",
+      "pdf": "/paper.pdf",
+      "historical_reader": "/position-paper-v0.1",
+      "archive_pdf": "/research/archive/sim-to-stage/v0.1/paper.pdf",
+      "citation_file": "CITATION.cff",
+      "pdf_note": "The deposited PDF retains the historical Sim-to-Stage Research credit and omits DOI. Preserve the original plus the approved explanatory note.",
+      "files": [
+        {
+          "source": "content/publications/sim-to-stage/v0.1/paper.pdf",
+          "sha256": "e938d637309e6bb6ba12d463f721d06f88d1abbaeb8e99d8391d199f2c4d9a6c",
+          "archive_public_path": "research/archive/sim-to-stage/v0.1/paper.pdf"
+        },
+        {
+          "source": "content/publications/sim-to-stage/v0.1/paper.md",
+          "sha256": "78302ccb50ca1100f4b688fe26cce8d1e51332fb7778de0b3414b6ff6aa0d238",
+          "archive_public_path": "research/archive/sim-to-stage/v0.1/paper.md"
+        },
+        {
+          "source": "content/publications/sim-to-stage/v0.1/paper.tex",
+          "sha256": "ca7514c6bb81ce9a22a4833b75c3fff197336cd91cf07b39adee8c41dec63c6c"
+        }
+      ],
+      "reading_editions": [
+        {
+          "page": "paper.html",
+          "language": "en",
+          "body_source": "content/publications/sim-to-stage/v0.1/en-body.html",
+          "authoritative": true
+        },
+        {
+          "page": "zh-CN/paper.html",
+          "language": "zh-CN",
+          "body_source": "content/publications/sim-to-stage/v0.1/zh-CN-body.html",
+          "authoritative": false
+        }
+      ]
+    }
+  ],
+  "research_overviews": [
+    {
+      "id": "foata",
+      "page": "/research/foata/",
+      "status": "research-in-progress",
+      "founder_approved": true,
+      "doi": null,
+      "pdf": null
+    },
+    {
+      "id": "theatre-preservation",
+      "page": "/research/theatre-preservation/",
+      "status": "research-in-progress",
+      "founder_approved": true,
+      "doi": null,
+      "pdf": null
+    }
+  ]
+}

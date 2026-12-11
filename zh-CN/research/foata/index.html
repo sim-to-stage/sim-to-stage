@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans" data-locale="zh-CN"><head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="robots" content="noindex, nofollow">
+
+  <meta name="theme-color" content="#030303">
+
+  <meta name="description" content="让计算服务于艺术意图。">
+
+  <title>Foata：面向戏剧制作的意图驱动计算 — Sim-to-Stage</title>
+
+  <link rel="icon" href="/brand/sim2stage/approved-hd-20261205/favicon-dark.ico?v=hd8k-1" data-dark-asset="/brand/sim2stage/approved-hd-20261205/favicon-dark.ico?v=hd8k-1" data-light-asset="/brand/sim2stage/approved-hd-20261205/favicon-light.ico?v=hd8k-1" sizes="any">
+
+  <link rel="icon" href="/brand/sim2stage/approved-hd-20261205/icon-app.svg?v=hd8k-1" data-dark-asset="/brand/sim2stage/approved-hd-20261205/icon-app.svg?v=hd8k-1" data-light-asset="/brand/sim2stage/approved-hd-20261205/icon-app-light.svg?v=hd8k-1" type="image/svg+xml">
+
+  <link rel="apple-touch-icon" href="/brand/sim2stage/approved-hd-20261205/icon-dark-180.png?v=hd8k-1" data-dark-asset="/brand/sim2stage/approved-hd-20261205/icon-dark-180.png?v=hd8k-1" data-light-asset="/brand/sim2stage/approved-hd-20261205/icon-light-180.png?v=hd8k-1" sizes="180x180">
+
+  <link rel="manifest" href="/site.webmanifest?v=hd8k-1">
+
+  <script src="/theme.js"></script>
+
+  <link rel="stylesheet" href="/stage.css">
+
+  <link rel="stylesheet" href="/brand.css?v=7">
+
+  <link rel="preload" href="/assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/cinematic.css?v=7">
+
+  <link rel="stylesheet" href="/round3.css?v=7">
+
+  <link rel="stylesheet" href="/final-visual.css?v=final-1">
+
+  <script src="/site-interactions.js?v=final-1" defer></script>
+
+  <link rel="stylesheet" href="/story.css?v=story-1">
+
+  <script src="/story.js?v=story-1" defer></script>
+
+<link rel="canonical" href="https://simtostage.com/zh-CN/research/foata/"><link rel="alternate" hreflang="en" href="https://simtostage.com/research/foata/"><link rel="alternate" hreflang="zh-Hans" href="https://simtostage.com/zh-CN/research/foata/"><link rel="alternate" hreflang="x-default" href="https://simtostage.com/research/foata/"><meta property="og:title" content="Foata：面向戏剧制作的意图驱动计算 — Sim-to-Stage"><meta property="og:description" content="让计算服务于艺术意图。"><meta property="og:site_name" content="Sim-to-Stage"><meta property="og:type" content="article"><meta property="og:url" content="https://simtostage.com/zh-CN/research/foata/"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:image" content="https://simtostage.com/brand/sim-to-stage-20261211/social-card-1200x630.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Foata：面向戏剧制作的意图驱动计算 — Sim-to-Stage"><meta name="twitter:description" content="让计算服务于艺术意图。"><meta name="twitter:image" content="https://simtostage.com/brand/sim-to-stage-20261211/social-card-1200x630.png"><link rel="stylesheet" href="/research-i18n.css"><script src="/i18n.js" defer></script><link rel="stylesheet" href="/site-refinements.css?v=20261211">
+</head>
+
+<body class="research-page" id="top"><a class="skip-link" href="#research-main">跳转到正文</a><header class="site-header"><div class="header-inner"><a class="site-brand" href="/zh-CN/index.html" aria-label="Sim-to-Stage 首页"><img class="brand-symbol brand-dark" src="/brand/sim-to-stage-20261211/mark-dark.svg" width="1824" height="1140" alt=""><img class="brand-symbol brand-light" src="/brand/sim-to-stage-20261211/mark-light.svg" width="1824" height="1140" alt=""><span class="brand-name" aria-hidden="true">Sim-to-Stage</span></a><button class="mobile-nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="展开导航" data-open-label="展开导航" data-close-label="收起导航" data-open-text="菜单" data-close-text="关闭">菜单</button><nav class="site-navigation" id="site-navigation" aria-label="主导航"><div class="nav-item"><div class="nav-primary-row"><a class="nav-primary" href="/zh-CN/index.html#product">产品</a><button class="nav-disclosure" type="button" aria-label="展开产品子菜单" aria-expanded="false" aria-controls="submenu-0"><svg viewbox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button></div><div class="subnav" id="submenu-0" role="group" aria-label="产品子菜单" hidden><a href="/zh-CN/index.html#product"><span>概览</span><small>制作系统</small></a><a href="/zh-CN/index.html#director-live"><span>Director Live</span><small>自然语言导演指令</small></a><a href="/zh-CN/index.html#concept"><span>走进 Sim-to-Stage</span><small>产品概念 · 2026 年 8 月</small></a><a href="/zh-CN/index.html#technology"><span>技术</span><small>Director Live · Foata · 制作世界模型</small></a></div></div><div class="nav-item"><div class="nav-primary-row"><a class="nav-primary" href="/zh-CN/index.html#sim-to-stage">Sim-to-Stage</a><button class="nav-disclosure" type="button" aria-label="展开 Sim-to-Stage 子菜单" aria-expanded="false" aria-controls="submenu-1"><svg viewbox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button></div><div class="subnav" id="submenu-1" role="group" aria-label="Sim-to-Stage 子菜单" hidden><a href="/zh-CN/index.html#sim-to-stage"><span>研究范式</span><small>意图、排练与现实制作</small></a><a href="/zh-CN/index.html#digital-rehearsal"><span>数字排练</span><small>查看概念</small></a><a href="/zh-CN/index.html#director-approval"><span>导演批准</span><small>艺术决定权属于导演</small></a></div></div><div class="nav-item"><div class="nav-primary-row"><a class="nav-primary" href="/zh-CN/research/">研究</a><button class="nav-disclosure" type="button" aria-label="展开研究子菜单" aria-expanded="false" aria-controls="submenu-2"><svg viewbox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button></div><div class="subnav" id="submenu-2" role="group" aria-label="研究子菜单" hidden><a href="/zh-CN/research/"><span>研究</span><small>概览</small></a><a href="/zh-CN/research/sim-to-stage/"><span>Sim-to-Stage</span><small>制作范式 · 立场论文 · v0.1</small></a><a href="/zh-CN/research/foata/"><span>Foata</span><small>计算研究 · 研究概览</small></a><a href="/zh-CN/research/theatre-preservation/"><span>从记录到执行</span><small>戏剧保存与传承 · 研究概览</small></a></div></div><div class="nav-item"><div class="nav-primary-row"><a class="nav-primary" href="/zh-CN/index.html#founder">创始人</a><button class="nav-disclosure" type="button" aria-label="展开创始人子菜单" aria-expanded="false" aria-controls="submenu-3"><svg viewbox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button></div><div class="subnav" id="submenu-3" role="group" aria-label="创始人子菜单" hidden><a href="/zh-CN/index.html#founder"><span>关于创始人</span><small>Tiantian Chen · 戏剧导演</small></a><a href="/zh-CN/index.html#contact"><span>联系</span><small>取得联系</small></a></div></div><div class="nav-item"><div class="nav-primary-row"><a class="nav-primary" href="/zh-CN/index.html#contact">联系</a><button class="nav-disclosure" type="button" aria-label="展开联系子菜单" aria-expanded="false" aria-controls="submenu-4"><svg viewbox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button></div><div class="subnav" id="submenu-4" role="group" aria-label="联系子菜单" hidden><a href="/zh-CN/index.html#contact"><span>取得联系</span><small>联系创始人</small></a><a href="https://www.linkedin.com/in/tiantian-chen-8799aa443/"><span>LinkedIn</span><small>创始人资料</small></a></div></div></nav><div class="header-tools"><a class="language-switch" lang="en" href="/research/foata/" data-language="en" aria-label="切换至英文">EN</a><button class="theme-toggle" type="button" data-light="浅色主题" data-dark="深色主题" data-to-light="切换至浅色主题" data-to-dark="切换至深色主题">浅色主题</button></div></div></header><main id="research-main" class="research-shell"><a class="research-back" href="/zh-CN/research/">← 返回研究</a><header class="research-mast study-mast"><div class="study-identity-copy"><p class="kicker">研究概览 · 研究进行中</p><h1>Foata：面向戏剧制作的意图驱动计算</h1><p class="research-lead">让计算服务于艺术意图。</p></div><figure class="research-glyph research-glyph--foata" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/research-glyphs/approved-20261205/foata.webp"><img src="/assets/research-glyphs/approved-20261205/foata.png" width="1254" height="1254" alt="" loading="eager" decoding="async"></picture></figure></header><div class="study-layout"><aside class="study-toc"><p>本页目录</p><a href="#summary">研究摘要</a><a href="#reading-0">研究问题</a><a href="#reading-1">研究方向</a><a href="#reading-2">人的艺术决定权</a><a href="#reading-3">研究状态</a></aside><article class="study-body"><section id="summary"><h2>研究摘要</h2><p>戏剧制作涉及众多艺术决策，需要在表演、空间、声音、灯光及现实制作条件之间保持协调一致。一个创作决定的变化，可能影响同一制作的其他多个部分。Foata 是 Sim-to-Stage 拟议的计算引擎，探索如何管理这些关联，同时使导演意图与艺术判断始终处于核心。研究方向是支持备选方案评价、专业贡献协同，以及制作演进过程中已批准创作决定的保留。其目的不是自动化艺术创作者的身份或权力，而是使复杂制作工作更加连贯，并更好地响应人的指导。Foata 尚在研发；本介绍描述研究目标，不代表一个已经完成或独立验证的引擎。</p></section><section id="reading-0"><h2>研究问题</h2><p>戏剧制作不只是独立创作成果的集合。表演、舞台调度、灯光、声音与制作条件的决策，必须作为同一艺术整体协同发挥作用。</p></section><section id="reading-1"><h2>研究方向</h2><p>Foata 研究计算辅助如何帮助创作团队评价备选方案，并在制作决策持续演进的过程中保持协调一致。</p></section><section id="reading-2"><h2>人的艺术决定权</h2><p>导演仍负责艺术决策。计算旨在支持这一判断，而非取代它。</p></section><section id="reading-3"><h2>研究状态</h2><p>研究进行中。本页介绍研究方向与预期目标，不呈现完整技术规范或已验证的性能结果。</p></section><a class="research-back" href="/zh-CN/research/">← 返回研究</a></article></div></main><footer class="site-footer">
+
+    <div class="shell footer-layout">
+
+      <a class="footer-brand" href="/zh-CN/index.html" aria-label="Sim-to-Stage 首页"><img class="brand-symbol brand-dark" src="/brand/sim-to-stage-20261211/mark-dark.svg" width="1824" height="1140" alt=""><img class="brand-symbol brand-light" src="/brand/sim-to-stage-20261211/mark-light.svg" width="1824" height="1140" alt=""><span class="brand-name" aria-hidden="true">Sim-to-Stage</span></a>
+
+      <p class="rename-note">Sim-to-Stage · S2S</p><nav aria-label="页脚导航"><a href="/zh-CN/research/">研究</a><a href="/zh-CN/paper.html#site-materials">署名与许可</a><a href="https://www.linkedin.com/in/tiantian-chen-8799aa443/">LinkedIn</a></nav>
+
+    </div>
+
+  </footer>
+
+
+
+  </body></html>

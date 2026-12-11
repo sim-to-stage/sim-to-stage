@@ -1,0 +1,37 @@
+/* Current naming, preserving the approved symbol, Inter and the inherited layout. */
+.site-brand,.footer-brand{display:flex;align-items:center;gap:11px;line-height:1;white-space:nowrap;text-decoration:none}
+.site-brand{width:clamp(185px,18vw,260px)}
+.site-brand .brand-symbol,.footer-brand .brand-symbol{width:28%;height:auto;flex:0 0 28%;object-fit:contain}
+.site-brand .brand-name,.footer-brand .brand-name{font-family:Inter,Arial,sans-serif;font-weight:450;letter-spacing:-.055em;font-size:clamp(19px,1.75vw,27px);color:inherit;line-height:1.2}
+.footer-brand{width:260px;max-width:100%;color:var(--research-text)}
+.footer-brand .brand-name{font-size:27px}
+.footer-brand .brand-light{display:none}
+:root[data-theme=light] .footer-brand .brand-dark{display:none}
+:root[data-theme=light] .footer-brand .brand-light{display:block}
+.production-statement{max-width:900px;margin:90px auto 60px;text-align:center}
+.production-statement blockquote{margin:20px 0;font-size:clamp(26px,3.2vw,43px);font-weight:450;line-height:1.35;letter-spacing:-.035em;color:var(--research-text)}
+.production-statement>p:last-child{max-width:61ch;margin:24px auto 0;color:var(--research-muted);line-height:1.8}
+.thesis-context .prose strong{font-weight:560;color:var(--research-text)}
+@media(max-width:1200px) and (min-width:1001px){.header-inner{gap:14px}.site-header .site-navigation{gap:12px}.header-tools{margin-left:0}.site-brand .brand-name{font-size:20px}}
+@media(max-width:1000px){.site-brand{width:185px;gap:8px}.site-brand .brand-name{font-size:20px}.production-statement{margin:65px auto 45px}}
+@media(max-width:420px){.site-brand{width:165px;gap:6px}.site-brand .brand-name{font-size:18px}.footer-brand{width:245px}.header-inner{gap:8px}}
+
+/* Parallel title phrases use typography rather than sentence punctuation. */
+h3 .title-line{display:block}
+
+/* Direct contact is available without leaving the site. */
+.contact-email-list{margin:32px 0 26px}
+.contact .contact-email-label{font-size:12px;letter-spacing:.06em;color:var(--research-muted);margin:0 0 8px}
+.contact-emails{list-style:none!important;padding:0!important;margin:0!important}
+.contact-emails li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--research-rule)}
+.contact-emails li:first-child{border-top:1px solid var(--research-rule)}
+.contact .contact-email{min-width:0;overflow-wrap:anywhere;color:var(--research-text);text-decoration:none;font-size:clamp(16px,1.5vw,20px);font-weight:450;letter-spacing:-.02em}
+.contact-email:hover{text-decoration:underline;text-underline-offset:4px}
+.copy-email{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:86px;min-height:44px;padding:9px 12px;border:1px solid var(--research-rule);border-radius:7px;background:transparent;color:var(--research-text);font:inherit;font-size:13px;cursor:pointer;transition:background .16s,border-color .16s}
+.copy-email:hover,.copy-email.is-copied{background:#a58abb17;border-color:#a58abb80}
+.copy-email:focus-visible,.contact-email:focus-visible{outline:2px solid #ac8cc7;outline-offset:4px}
+.copy-email:disabled{cursor:progress;opacity:.65}
+.contact-copy-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+.contact .contact-copy-status.is-error{position:static;width:auto;height:auto;clip-path:none;white-space:normal;font-size:14px;margin:12px 0 0;color:var(--research-muted)}
+@media(max-width:420px){.contact-emails li{gap:10px}.copy-email{min-width:76px;padding:9px 10px}.contact .contact-email{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.copy-email{transition:none}}
