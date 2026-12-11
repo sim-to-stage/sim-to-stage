@@ -1,0 +1,124 @@
+/* One document-space field spans Hero, Product and Sim-to-Stage. */
+body.opening-continuity {
+  position:relative;
+  isolation:isolate;
+  --opening-hero-end:1100px;
+  --opening-paradigm-start:2000px;
+  --opening-end:3000px;
+  --opening-light-fade:clamp(420px,58svh,720px);
+}
+body.opening-continuity::before,
+body.opening-continuity::after {
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:var(--opening-end);
+  pointer-events:none;
+  z-index:-1;
+}
+body.opening-continuity::before {
+  background:linear-gradient(180deg,
+    #000 0,
+    #000 calc(var(--opening-hero-end)*.40),
+    #040207 calc(var(--opening-hero-end)*.72),
+    #0d0913 var(--opening-hero-end),
+    #171021 calc((var(--opening-hero-end) + var(--opening-paradigm-start))*.5),
+    #15101f var(--opening-paradigm-start),
+    #120d1c calc(var(--opening-paradigm-start)*.4 + var(--opening-end)*.6),
+    #0a080e var(--opening-end));
+}
+body.opening-continuity::after {
+  background:
+    radial-gradient(ellipse at 24% 53%,#84649f12,transparent 65%),
+    radial-gradient(ellipse at 83% 77%,#8b68aa10,transparent 58%);
+  mask-image:linear-gradient(transparent 8%,#000 34%,#000 72%,transparent 100%);
+  -webkit-mask-image:linear-gradient(transparent 8%,#000 34%,#000 72%,transparent 100%);
+}
+body.opening-continuity .hero,
+body.opening-continuity .product.story-thesis,
+body.opening-continuity .paradigm.story-paradigm {
+  background:transparent;
+}
+/* Remove the old, independently painted Hero end-cap. */
+body.opening-continuity .hero::after {display:none}
+body.opening-continuity .hero .unveiling-art {background:transparent}
+body.opening-continuity .product.story-thesis::before {
+  background-image:url('/brand/sim2stage/approved-c-slender-v4-20261206/C-slender-v4-transparent-2048.webp');
+}
+[data-theme="light"] body.opening-continuity::before {
+  height:100%;
+  background:linear-gradient(180deg,
+    #08050f 0,
+    #0b0714 calc(var(--opening-hero-end)*.36),
+    #171024 calc(var(--opening-hero-end)*.72),
+    #30213f var(--opening-hero-end),
+    #4d465e calc(var(--opening-hero-end) + var(--opening-light-fade)*.20),
+    #898497 calc(var(--opening-hero-end) + var(--opening-light-fade)*.44),
+    #bebbc9 calc(var(--opening-hero-end) + var(--opening-light-fade)*.70),
+    #e9e8ef calc(var(--opening-hero-end) + var(--opening-light-fade)),
+    #e9e8ef 100%);
+}
+[data-theme="light"] body.opening-continuity::after {
+  background:
+    radial-gradient(ellipse at 27% 43%,#b194cf1c,transparent 64%),
+    radial-gradient(ellipse at 83% 73%,#a483bd12,transparent 58%);
+}
+[data-theme="light"] body.opening-continuity .product.story-thesis {
+  padding-top:calc(var(--opening-light-fade) + 64px);
+}
+@media print {
+  body.opening-continuity::before,body.opening-continuity::after{display:none}
+  [data-theme="light"] body.opening-continuity .product.story-thesis{padding-top:88px}
+}
+
+/* Dark homepage: one black-to-muted-purple rise, then the same ground to the footer. */
+:root[data-theme="dark"] body.opening-continuity {
+  --continuous-ground:#14111c;
+  background:var(--continuous-ground);
+}
+:root[data-theme="dark"] body.opening-continuity::before {
+  height:100%;
+  background:linear-gradient(180deg,
+    #000 0,
+    #000 calc(var(--opening-hero-end)*.40),
+    #030205 calc(var(--opening-hero-end)*.72),
+    #0d0b13 var(--opening-hero-end),
+    var(--continuous-ground) calc(var(--opening-hero-end) + clamp(120px,16svh,220px)),
+    var(--continuous-ground) 100%);
+}
+/* No bright middle halo or return to black; content provides the visual hierarchy. */
+:root[data-theme="dark"] body.opening-continuity::after {display:none}
+:root[data-theme="dark"] body.opening-continuity .section,
+:root[data-theme="dark"] body.opening-continuity .site-footer {
+  background:transparent;
+}
+:root[data-theme="dark"] body.opening-continuity .site-footer {border-top-color:transparent}
+
+/* Light homepage: cool-grey ambient light with broad, low-chroma edge mist. */
+@media screen {
+  :root[data-theme="light"] body.opening-continuity {
+    --mist-left-reach:clamp(300px,max(calc(var(--gutter) + 180px),calc((100vw - 1700px)/2 + 200px)),800px);
+    --mist-right-reach:clamp(350px,max(calc(var(--gutter) + 220px),calc((100vw - 1700px)/2 + 260px)),850px);
+    background:#e9e8ef;
+  }
+  :root[data-theme="light"] body.opening-continuity::after {
+    top:var(--blush-start,calc(var(--opening-hero-end) + var(--opening-light-fade) - 76px));
+    height:calc(var(--blush-end,100%) - var(--blush-start,calc(var(--opening-hero-end) + var(--opening-light-fade) - 76px)));
+    background:
+      radial-gradient(ellipse var(--mist-left-reach) 90% at -3% 35%,#9997ae57 0%,#9997ae30 42%,#9997ae10 72%,#9997ae00 100%),
+      radial-gradient(ellipse var(--mist-right-reach) 110% at 103% 68%,#979bad4f 0%,#979bad2a 44%,#979bad0d 76%,#979bad00 100%);
+    mask-image:linear-gradient(transparent,#000 300px,#000 calc(100% - 220px),transparent);
+    -webkit-mask-image:linear-gradient(transparent,#000 300px,#000 calc(100% - 220px),transparent);
+  }
+  :root[data-theme="light"] body.opening-continuity .section {background:transparent}
+  :root[data-theme="light"] body.opening-continuity .site-footer {
+    background:#dedee7;
+    border-top:1px solid #c7c6d3;
+  }
+}
+@media screen and (max-width:820px) {
+  :root[data-theme="light"] body.opening-continuity {--mist-left-reach:150px;--mist-right-reach:175px}
+}
+@media screen and (max-width:460px) {
+  :root[data-theme="light"] body.opening-continuity {--mist-left-reach:100px;--mist-right-reach:120px}
+}

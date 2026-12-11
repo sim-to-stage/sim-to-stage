@@ -1,5 +1,7 @@
 # Sim-to-Stage
 
+> Website v1.0.0 (2026-12-11): [maintenance](MAINTENANCE.md), [changelog](CHANGELOG.md), [publications](content/publications.json), [release record](releases/website-v1.0.0.json). Use `python tools/website.py check` and `python tools/website.py build`. Website and paper version numbers are separate.
+
 > A paradigm for compiling director intent into rehearsable, executable,
 > audit-traceable live-stage artifacts under a single authoritative truth source.
 

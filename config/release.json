@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "tag": "website-v1.0.0",
+  "domain": "https://simtostage.com",
+  "production_branch": "main",
+  "founder_approved": true,
+  "approval_date": "2026-12-11",
+  "approval_scope": "Founder approved current preview including stacked headings and email controls; explicitly authorized this version commit/push/main merge/Pages publication"
+}

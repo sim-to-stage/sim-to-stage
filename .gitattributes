@@ -1,0 +1,2 @@
+# Preserve approved source and asset bytes across Windows/Linux checkouts.
+* -text

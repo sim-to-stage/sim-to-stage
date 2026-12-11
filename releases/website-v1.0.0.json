@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "tag": "website-v1.0.0",
+  "approved_date": "2026-12-11",
+  "previous_main": "74829e4220f5828e7fa671d9d7a8b4a8b38b7495",
+  "previous_cloudflare_deployment": "672dafec-b75d-4a63-96c3-bcff3af7f0a0",
+  "previous_deployment_url": "https://672dafec.sim-to-stage.pages.dev",
+  "cloudflare_project": "sim-to-stage",
+  "source_archive_file": "founder-approved-full-source.zip",
+  "source_archive_sha256": "3d82b38463765d7c12b2c3484170f13f99c5d62b7221dc3acc9c3d14093f86a0",
+  "archive_visibility": "Private Founder-held archive outside public output",
+  "approved_web_manifest_sha256": "681bc78bcebd54d45af976b2f9dd224ebb8e98c57bc3b866275dfffe5f64244f",
+  "publication_only_changes": [
+    "Remove preview noindex metadata in production",
+    "Production robots allow with sitemap",
+    "Version/provenance stamp and publication index",
+    "Immutable versioned PDF/Markdown archive URLs"
+  ],
+  "receipt_location": "GitHub release website-v1.0.0 assets and Founder release handoff; final merge/deployment SHA recorded after publication"
+}
